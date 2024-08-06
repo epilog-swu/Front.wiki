@@ -1,4 +1,4 @@
-<img width="594" alt="image" src="https://github.com/user-attachments/assets/f52d6af0-e925-461d-b9f4-ffb753321227">
+<img width="720" alt="image" src="https://github.com/user-attachments/assets/f52d6af0-e925-461d-b9f4-ffb753321227">
 
 ## 회의록
 2024년 7월 5일부터 현재까지의 회의록은 아래 노트를 확인해주세요.
