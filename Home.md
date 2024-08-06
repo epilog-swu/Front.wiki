@@ -1,4 +1,3 @@
-# 당뇨 환자를 위한 똑똑한 동반자 Dialog 
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/16e3a868-dd76-4291-9808-80020d0ace01">
 
 ## 아젠다
