@@ -6,3 +6,5 @@
 
 ## etc.
 사이드메뉴를 통해 다양한 문서를 확인하실 수 있습니다.
+- [기획서 보러가기]()
+- [팀 규칙 보러가기](https://github.com/epilog-swu/Front/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
