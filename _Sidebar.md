@@ -1,6 +1,7 @@
 ## 기획문서
 - 기획서
 - [프로토타입(외부링크)](https://www.figma.com/design/9SYxVotl6yW1SbNq2UKAO0/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%A2%85%ED%95%A9%EC%84%A4%EA%B3%84?node-id=8-2&t=u3r4ksBBU0RXYrUY-1)
+- [API 명세서(외부링크)](https://bini-team.notion.site/API-1d36c84daf184653b2f5985e68207657?pvs=4)
 
 ## 팀규칙
 - [팀 규칙](https://github.com/epilog-swu/Front/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
